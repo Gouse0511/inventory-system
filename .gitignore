@@ -1,0 +1,4 @@
+/config/db.php
+# XAMPP/PHP specific
+*.log
+.DS_Store
